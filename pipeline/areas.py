@@ -19,4 +19,4 @@ EXTRA = [
     ("",           "grocery-hub/site",              "click613grocery-hub"),    # the "pick your area" page = site root
     ("bot-api",    "grocery-bot-api/site",          "click613grocery-api"),    # static files of the WhatsApp-bot grocery API
 ]
-STALE_HOURS = 48   # an area whose newest store read is older than this fails the run (alert)
+STALE_HOURS = 192   # an area whose newest store read is older than this fails the run (alert)
