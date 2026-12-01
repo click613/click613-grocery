@@ -1,14 +1,14 @@
 name: Daily grocery price refresh
 
-# Runs every day at about 4:15 AM New York time, all year.
+# Runs once a week (Sunday) at about 4:15 AM New York time, all year.
 # GitHub's schedule is in UTC and does not follow daylight saving time, so there are two triggers:
 #   08:15 UTC = 4:15 AM EDT (summer, March-November)    09:15 UTC = 4:15 AM EST (winter, November-March)
-# The "gate" job lets only the one that lands at 4 AM New York time through, so the job runs once a day.
+# The "gate" job lets only the one that lands at 4 AM New York time through, so the job runs once a week.
 # GitHub may start scheduled runs some minutes late on busy mornings; that is normal.
 on:
   schedule:
-    - cron: "15 8 * * *"
-    - cron: "15 9 * * *"
+    - cron: "15 8 * * 0"
+    - cron: "15 9 * * 0"
   workflow_dispatch:
     inputs:
       mode:
@@ -36,7 +36,7 @@ jobs:
         run: |
           Z=$(TZ=America/New_York date +%Z)     # EDT in summer, EST in winter
           S="${{ github.event.schedule }}"
-          if [ "${{ github.event_name }}" != "schedule" ] || { [ "$S" = "15 8 * * *" ] && [ "$Z" = "EDT" ]; } || { [ "$S" = "15 9 * * *" ] && [ "$Z" = "EST" ]; }; then
+          if [ "${{ github.event_name }}" != "schedule" ] || { [ "$S" = "15 8 * * 0" ] && [ "$Z" = "EDT" ]; } || { [ "$S" = "15 9 * * 0" ] && [ "$Z" = "EST" ]; }; then
             echo "go=true" >> "$GITHUB_OUTPUT"; echo "running (trigger '$S', New York on $Z)"
           else
             echo "go=false" >> "$GITHUB_OUTPUT"; echo "skipping: trigger '$S' is the other daylight-saving slot (New York on $Z)"
