@@ -1,0 +1,33 @@
+{
+ "ok_areas": [
+  "bpflatbush",
+  "williamsburg",
+  "crownheights",
+  "fivetowns",
+  "monsey",
+  "kj",
+  "teaneck",
+  "passaic",
+  "queens",
+  "farrockaway"
+ ],
+ "failed_areas": {},
+ "stale_2d": [
+  "brooklynprices",
+  "williamsburgprices",
+  "crownheightsprices",
+  "fivetownsprices",
+  "monseyprices",
+  "kjprices",
+  "teaneckprices",
+  "passaicprices",
+  "queensprices",
+  "farrockawayprices"
+ ],
+ "published": true,
+ "fetched": false,
+ "version": "20261204r1424",
+ "readers": [],
+ "took_s": 128,
+ "finished": "2026-12-04T14:26:44Z"
+}
