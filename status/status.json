@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-06T14:22:49+00:00",
- "run_started": "2026-12-06T14:19:36+00:00",
+ "generated": "2026-12-06T15:38:17+00:00",
+ "run_started": "2026-12-06T15:35:38+00:00",
  "all_ok": true,
  "stale_areas": [],
- "bot_api_built": "2026-12-06T14:22:49Z",
+ "bot_api_built": "2026-12-06T15:38:17Z",
  "crashed_steps": [],
  "areas": [
   {
@@ -11,7 +11,7 @@
    "name": "Lakewood",
    "last_updated": "2026-11-30T17:58:37-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.4,
+   "age_hours": 136.7,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Seasons Lakewood",
@@ -33,7 +33,7 @@
    "name": "Boro Park & Flatbush",
    "last_updated": "2026-11-30T17:48:17-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.6,
+   "age_hours": 136.8,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Breadberry",
@@ -61,7 +61,7 @@
    "name": "Williamsburg",
    "last_updated": "2026-11-30T17:42:37-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.7,
+   "age_hours": 136.9,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Rosemary Kosher Supermarket",
@@ -78,7 +78,7 @@
    "name": "Crown Heights",
    "last_updated": "2026-11-30T17:41:55-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.7,
+   "age_hours": 136.9,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "The Market Place (KosherFamily)",
@@ -91,7 +91,7 @@
    "name": "Five Towns",
    "last_updated": "2026-11-30T17:41:01-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.7,
+   "age_hours": 137.0,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Seasons Lawrence",
@@ -105,7 +105,7 @@
    "name": "Monsey",
    "last_updated": "2026-11-30T17:52:51-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.5,
+   "age_hours": 136.8,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Rockland Kosher Supermarket",
@@ -123,7 +123,7 @@
    "name": "KJ / Monroe",
    "last_updated": "2026-11-30T17:41:56-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.7,
+   "age_hours": 136.9,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Landau's Supermarket KJ",
@@ -137,7 +137,7 @@
    "name": "Teaneck / Bergenfield",
    "last_updated": "2026-11-30T17:44:19-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.6,
+   "age_hours": 136.9,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Grand & Essex Market",
@@ -151,7 +151,7 @@
    "name": "Passaic / Clifton",
    "last_updated": "2026-11-30T17:44:19-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.6,
+   "age_hours": 136.9,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Food Showcase",
@@ -166,7 +166,7 @@
    "name": "Queens (Kew Gardens Hills)",
    "last_updated": "2026-11-30T17:44:44-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.6,
+   "age_hours": 136.9,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Seasons Queens",
@@ -179,7 +179,7 @@
    "name": "Far Rockaway",
    "last_updated": "2026-11-30T17:41:01-05:00",
    "last_updated_date_et": "2026-11-30",
-   "age_hours": 135.7,
+   "age_hours": 137.0,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Seasons Lawrence",
