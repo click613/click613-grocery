@@ -1,23 +1,21 @@
 # Grocery prices: daily run status
 
-Generated 2026-12-11T14:07:06+00:00 (UTC). An area is **stale** when its newest prices are more than 192 hours old.
-
-This was a **no-fetch** run (rebuilt from the saved reads; no store was contacted), so no store shows as refreshed.
+Generated 2026-12-14T15:51:52+00:00 (UTC). An area is **stale** when its newest prices are more than 192 hours old.
 
 | Area | Last updated (ET date) | Age (h) | Status | Stores that kept older prices this run |
 |---|---|---|---|---|
-| Lakewood | 2026-12-06 | 115.9 | ok | (no-fetch run) |
-| Boro Park & Flatbush | 2026-12-06 | 116.1 | ok | (no-fetch run) |
-| Williamsburg | 2026-12-06 | 116.2 | ok | (no-fetch run) |
-| Crown Heights | 2026-12-06 | 116.2 | ok | (no-fetch run) |
-| Five Towns | 2026-12-06 | 116.2 | ok | (no-fetch run) |
-| Monsey | 2026-12-06 | 116.0 | ok | (no-fetch run) |
-| KJ / Monroe | 2026-12-06 | 116.2 | ok | (no-fetch run) |
-| Teaneck / Bergenfield | 2026-12-06 | 116.1 | ok | (no-fetch run) |
-| Passaic / Clifton | 2026-12-06 | 116.1 | ok | (no-fetch run) |
-| Queens (Kew Gardens Hills) | 2026-12-06 | 116.1 | ok | (no-fetch run) |
-| Far Rockaway | 2026-12-06 | 116.2 | ok | (no-fetch run) |
+| Lakewood | 2026-12-06 | 189.7 | ok | Seasons Lakewood, Seasons Toms River, Nutmeg Kosher Market, Aisle 9 Lakewood, Aisle 9 Jackson, Super Stop, Kosher West, Kosher Village, Evergreen Kosher, Gourmet Glatt, NPGS, Foodex |
+| Boro Park & Flatbush | 2026-12-14 | 0.1 | ok | Breadberry, Certo Market, Mega 53 Market, Landau's Kosher Supermarket, Mountain Fruit, Moisha's Discount Supermarket, Pomegranate, Glatt Mart, Kosher Corner Supermarket |
+| Williamsburg | 2026-12-14 | 0.1 | ok | Rosemary Kosher Supermarket, All Fresh Supermarket, Hatzlacha Supermarket |
+| Crown Heights | 2026-12-06 | 190.0 | ok | The Market Place (KosherFamily), Empire Kosher Supermarket, Kahan's Superette |
+| Five Towns | 2026-12-06 | 190.0 | ok | Seasons Lawrence, I & D Glatt Market, Gourmet Glatt, Rockaway Kosher |
+| Monsey | 2026-12-14 | 0.1 | ok | Rockland Kosher Supermarket, Evergreen Kosher Market, Wesley Kosher, Monsey Glatt, Newday Market |
+| KJ / Monroe | 2026-12-14 | 0.1 | ok | Landau's Supermarket KJ, Gesheft, Refresh Supermarket |
+| Teaneck / Bergenfield | 2026-12-14 | 0.1 | ok | Grand & Essex Market, Glatt Express, Cedar Market |
+| Passaic / Clifton | 2026-12-14 | 0.1 | ok | Grand & Essex Market, Aisle One, Glatt Express, Cedar Market |
+| Queens (Kew Gardens Hills) | 2026-12-06 | 189.9 | ok | Seasons Queens, Wasserman Supermarket, Aron's Kissena Farms |
+| Far Rockaway | 2026-12-06 | 190.0 | ok | Seasons Lawrence, Rockaway Kosher, Gourmet Glatt |
 
-Bot API built: 2026-12-11T14:07:05Z
+Bot API built: 2026-12-14T15:51:09Z
 
 A store listed in the last column could not be read this run (site down, changed, or blocking the server); it keeps its previous prices and shows its own date. See the run log for the reader's last line.
