@@ -45,7 +45,8 @@ jobs:
   refresh:
     needs: gate
     if: needs.gate.outputs.go == 'true'
-    runs-on: ubuntu-latest
+    # Keep Playwright on a stable runner; the Ubuntu 26.04 image had a broken APT feed.
+    runs-on: ubuntu-24.04
     timeout-minutes: 180
     environment:
       name: github-pages
