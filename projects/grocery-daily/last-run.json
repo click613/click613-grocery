@@ -1,0 +1,27 @@
+{
+ "ok_areas": [
+  "bpflatbush",
+  "williamsburg",
+  "crownheights",
+  "fivetowns",
+  "monsey",
+  "kj",
+  "teaneck",
+  "passaic",
+  "queens",
+  "farrockaway"
+ ],
+ "failed_areas": {},
+ "stale_2d": [
+  "crownheightsprices",
+  "fivetownsprices",
+  "queensprices",
+  "farrockawayprices"
+ ],
+ "published": true,
+ "fetched": false,
+ "version": "20261214r1556",
+ "readers": [],
+ "took_s": 168,
+ "finished": "2026-12-14T15:58:54Z"
+}
