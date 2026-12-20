@@ -12,9 +12,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "full = read every store; mcg-only = read MyCloudGrocer stores only; no-fetch = rebuild saved reads"
+        description: "full = read every store; mcg-only = read MyCloudGrocer stores; breadberry-only = read Breadberry; no-fetch = rebuild saved reads"
         type: choice
-        options: [full, mcg-only, no-fetch]
+        options: [full, mcg-only, breadberry-only, no-fetch]
         default: full
 
 permissions:
@@ -96,23 +96,24 @@ jobs:
           case "$MODE" in
             full) python pipeline/run_all.py ;;
             mcg-only) python pipeline/run_all.py --mcg-only ;;
+            breadberry-only) timeout -k 30 2600 python pipeline/run_breadberry.py ;;
             no-fetch) python pipeline/run_all.py --no-fetch ;;
             *) echo "Unknown refresh mode" >&2; exit 2 ;;
           esac
 
       # Deploy whatever was built, even when an area is stale, so the fresh areas still go live.
       - name: Upload site
-        if: always() && hashFiles('site/index.html') != ''
+        if: always() && hashFiles('site/index.html') != '' && (inputs.mode != 'breadberry-only' || steps.run.outcome == 'success')
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - name: Deploy to GitHub Pages
         id: deploy
-        if: always() && hashFiles('site/index.html') != ''
+        if: always() && hashFiles('site/index.html') != '' && (inputs.mode != 'breadberry-only' || steps.run.outcome == 'success')
         uses: actions/deploy-pages@v4
 
       - name: Save today's data (state branch) and status report (main)
-        if: always() && hashFiles('site/status.json') != ''
+        if: always() && hashFiles('site/status.json') != '' && (inputs.mode != 'breadberry-only' || (steps.run.outcome == 'success' && steps.deploy.outcome == 'success'))
         run: |
           git config user.name "click613-grocery-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -126,7 +127,7 @@ jobs:
           fi
 
       - name: Email alert (optional, needs the SMTP secrets)
-        if: failure()
+        if: failure() && inputs.mode != 'breadberry-only'
         env:
           SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
