@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); PROJ = os.path.join(ROOT, "projects")
 sys.path.insert(0, HERE)
 from areas import AREAS, EXTRA, STALE_HOURS
+from store_freshness import store_age, summarize
 
 SKIP_FILES = {"_worker.js", "tab-site.json", "stats.html", "_headers", "_redirects"}
 AREA_KEYS = {a[0] for a in AREAS}
@@ -82,7 +83,8 @@ def area_status(key, name, site_dir, now, run_started):
     for s in m.get("stores", []):
         c = parse_ts(s.get("checked"))
         fresh = bool(c and run_started and c >= run_started)
-        stores.append({"key": s.get("key"), "name": s.get("name"), "checked": s.get("checked"), "refreshed_this_run": fresh})
+        stores.append({"key": s.get("key"), "name": s.get("name"), "checked": s.get("checked"), "refreshed_this_run": fresh,
+                       **store_age(s.get("checked"), now, STALE_HOURS)})
         if run_started and not fresh: not_today.append(s.get("name") or s.get("key"))
     st["stores"] = stores
     st["stores_not_refreshed_this_run"] = not_today   # these kept their previous prices (their own date shows on the page)
@@ -112,6 +114,7 @@ def main():
     status = {"generated": now.isoformat(timespec="seconds"), "run_started": run_started.isoformat() if run_started else None,
               "stale_after_hours": STALE_HOURS, "all_ok": all(s.get("ok") for s in statuses),
               "stale_areas": [s["area"] for s in statuses if s.get("stale")], "areas": statuses}
+    status["store_freshness"] = summarize(statuses, now, STALE_HOURS)
     try:
         status["bot_api_built"] = json.load(open(os.path.join(out, "bot-api", "api", "cities.json"))).get("built")
     except Exception: status["bot_api_built"] = None
