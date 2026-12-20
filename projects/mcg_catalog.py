@@ -10,7 +10,6 @@ from time import sleep, strftime
 
 import requests
 
-UA = 'Click613 price check (admin@click613.com)'
 KEEP = 'Id SPId N P O P_v SP CN CatId Cat SKU PQ PN iCS BOGO_BuyQty BOGO_GetQty BOGO_OfferPercentage BOGO_ValidBy StcQ CC'.split()
 # Current official origins of legacy www entries, confirmed on the public storefronts.
 CANONICAL = {f'www.{host}': host for host in (
@@ -82,7 +81,7 @@ def fetch_mcg(raw_dir, key, host, sid, delay=1.0):
     with open(Path(tempfile.gettempdir()) / f'click613-mcg-{canonical}.lock', 'a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         with requests.Session() as session:
-            session.headers.update({'User-Agent': UA, 'Accept': 'application/json'})
+            session.headers.update({'Accept': 'application/json'})
             _select_branch(session, base, sid)
             items, total = _read_pages(session, base, sid, delay)
         _check_preserved_snapshot(path, len(items))
