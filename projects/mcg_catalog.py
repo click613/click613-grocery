@@ -31,13 +31,15 @@ def _select_branch(session, base, sid):
             raise ValueError(f'storefront did not confirm requested branch {sid}')
 
 
-def _read_pages(session, base, sid, delay):
+def _read_pages(session, base, sid, delay, order_by=None):
     items, total, last = {}, None, 1
     page = 1
     while page <= last:
         params = {'pageNumber': page, 'q': '*', 'filterMode': '00000000'}
         if sid is not None:
             params['storeId'] = sid
+        if order_by is not None:
+            params['orderby'] = order_by
         result = _public_json(session.post(
             base + '/proxy-api/AjaxFilter/JsonProductsList', params=params, data='[]', timeout=30,
             headers={'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest'},
@@ -45,10 +47,17 @@ def _read_pages(session, base, sid, delay):
         pager = result['pager']
         if pager.get('PageNumber') != page:
             raise ValueError(f'catalog did not return requested page {page}')
+        if order_by is not None and result.get('orderby') != order_by:
+            raise ValueError('storefront did not confirm requested catalog sort')
         if page == 1:
             total, last = result['productsCount'], pager['LastIndex']
             if not isinstance(total, int) or total <= 0 or not isinstance(last, int) or not 1 <= last <= 400:
                 raise ValueError('catalog returned an invalid count or page range')
+        elif order_by is not None:
+            current_total = result.get('productsCount')
+            if pager.get('LastIndex') != last or type(current_total) is not int or current_total <= 0:
+                raise ValueError('catalog page range or count became invalid mid-read')
+            total = max(total, current_total)
         rows = json.loads(result['productsJson'] or '[]')
         if not isinstance(rows, list) or not rows or not any(row.get('Id') and row.get('N') for row in rows):
             raise ValueError(f'catalog page {page} was empty or malformed')
@@ -74,6 +83,9 @@ def _check_preserved_snapshot(path, count):
 def fetch_mcg(raw_dir, key, host, sid, delay=1.0):
     canonical = CANONICAL.get(host, host)
     base = 'https://' + canonical
+    # Breadberry's documented storefront Lowest Price sort avoids repeated blocks
+    # in its default page order. No other branch changes sort or request cadence.
+    order_by = 1 if (canonical, key, sid) == ('breadberry.com', 'breadberry', 1) else None
     raw = Path(raw_dir)
     path = raw / f'{key}.json.gz'
     raw.mkdir(parents=True, exist_ok=True)
@@ -83,10 +95,12 @@ def fetch_mcg(raw_dir, key, host, sid, delay=1.0):
         with requests.Session() as session:
             session.headers.update({'Accept': 'application/json'})
             _select_branch(session, base, sid)
-            items, total = _read_pages(session, base, sid, delay)
+            items, total = _read_pages(session, base, sid, delay, order_by)
         _check_preserved_snapshot(path, len(items))
         meta = {'store': key, 'host': host, 'sid': sid, 'count': len(items), 'reported': total,
                 'checked': strftime('%Y-%m-%dT%H:%M:%S%z')}
+        if order_by is not None:
+            meta['orderby'] = order_by
         temp = tempfile.NamedTemporaryFile(dir=raw, prefix=f'.{key}-', delete=False)
         temp.close()
         try:

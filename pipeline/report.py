@@ -61,7 +61,7 @@ def main():
         elif a.get("stores_not_refreshed_this_run") and st.get("run_started") and not nofetch:
             print(f"::warning title=Stores not refreshed::{a.get('name')}: " + ", ".join(a["stores_not_refreshed_this_run"]))
     if stores is not None and not stores["all_stores_fresh"]:
-        details = [f"{x['name']} ({x['key']})" for x in stores["stale_stores"]]
+        details = [f"{x['name']} ({x['store_id']})" for x in stores["stale_stores"]]
         if stores["areas_without_store_data"]:
             details.append("Missing area store data: " + ", ".join(stores["areas_without_store_data"]))
         print(f"::warning title=Individual grocery stores stale::{stores['stale_store_count']} stale store reads. "

@@ -26,12 +26,15 @@ def summarize(areas, now, stale_after_hours):
         if not rows:
             areas_without_stores.append(area.get('area') or 'unknown')
         for n, row in enumerate(rows):
-            ident = row.get('key') or f"{area.get('area')}:unknown-{n}"
-            info = stores.setdefault(ident, {'key': ident, 'name': row.get('name') or ident,
+            area_key = area.get('area') or 'unknown'
+            key = row.get('key') or f"{area_key}:unknown-{n}"
+            # Two separately configured catalog branches reuse this legacy key.
+            # Other area copies, such as Seasons Lawrence, use one source snapshot.
+            ident = f'{key}:{area_key}' if key == 'evergreen' else key
+            info = stores.setdefault(ident, {'key': key, 'store_id': ident, 'name': row.get('name') or ident,
                                              'stale_areas': [], 'needs_date': False})
             state = store_age(row.get('checked'), now, stale_after_hours)
             if state['stale']:
-                area_key = area.get('area') or 'unknown'
                 if area_key not in info['stale_areas']:
                     info['stale_areas'].append(area_key)
                 if state['age_hours'] is None:

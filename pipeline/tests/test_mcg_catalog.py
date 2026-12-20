@@ -47,6 +47,32 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(all(x.kwargs['params']['storeId'] == 2 and x.kwargs['data'] == '[]' for x in active.post.call_args_list))
 
     @patch.object(mcg.requests, 'Session')
+    def test_breadberry_uses_storefront_sort_and_rejects_mismatch(self, session):
+        active = session.return_value.__enter__.return_value
+        active.get.return_value = Response({'StoreId': 1})
+        first, second = page(1, 4, 2, [1, 2]), page(2, 4, 2, [3, 4])
+        first.body['orderby'] = 1
+        second.body['orderby'] = 1
+        active.post.side_effect = [first, second]
+        with tempfile.TemporaryDirectory() as temp:
+            meta = mcg.fetch_mcg(temp, 'breadberry', 'breadberry.com', 1, delay=0)
+            raw = Path(temp) / 'breadberry.json.gz'
+            before = raw.read_bytes()
+            self.assertEqual((meta['count'], meta['reported'], meta['orderby']), (4, 4, 1))
+            self.assertTrue(all(x.kwargs['params']['orderby'] == 1 for x in active.post.call_args_list))
+            second.body['orderby'] = 0
+            active.post.side_effect = [first, second]
+            with self.assertRaisesRegex(ValueError, 'did not confirm requested catalog sort'):
+                mcg.fetch_mcg(temp, 'breadberry', 'breadberry.com', 1, delay=0)
+            self.assertEqual(raw.read_bytes(), before)
+            second.body['orderby'] = 1
+            second.body['productsCount'] = 9
+            active.post.side_effect = [first, second]
+            with self.assertRaisesRegex(ValueError, 'catalog did not reconcile'):
+                mcg.fetch_mcg(temp, 'breadberry', 'breadberry.com', 1, delay=0)
+            self.assertEqual(raw.read_bytes(), before)
+
+    @patch.object(mcg.requests, 'Session')
     def test_wrong_branch_never_contacts_catalog(self, session):
         active = session.return_value.__enter__.return_value
         active.get.return_value = Response({'StoreId': 1})

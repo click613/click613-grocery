@@ -26,6 +26,13 @@ class StoreFreshnessTests(unittest.TestCase):
         self.assertEqual((out['store_count'], out['stale_store_count']), (2, 1))
         self.assertEqual(out['stale_stores'][0]['stale_areas'], ['a', 'b'])
 
+    def test_evergreen_legacy_key_identifies_two_independent_branches(self):
+        rows = [{'area': 'lakewood', 'stores': [{'key': 'evergreen', 'name': 'Evergreen Kosher', 'checked': '2026-11-01T13:30:00Z'}]},
+                {'area': 'monsey', 'stores': [{'key': 'evergreen', 'name': 'Evergreen Kosher Market', 'checked': '2026-10-27T13:30:00Z'}]}]
+        out = summarize(rows, NOW, 192)
+        self.assertEqual((out['store_count'], out['stale_store_count']), (2, 2))
+        self.assertEqual([s['store_id'] for s in out['stale_stores']], ['evergreen:lakewood', 'evergreen:monsey'])
+
     def test_unknown_age_and_missing_area_do_not_count_as_current(self):
         for item in (None, '', '2026-12-20T17:00:00', '2026-12-20T17:01:00Z'):
             self.assertTrue(store_age(item, NOW, 192)['stale'])
