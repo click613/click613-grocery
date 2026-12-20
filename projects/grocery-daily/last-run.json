@@ -1,0 +1,13 @@
+{
+ "ok_areas": [
+  "bpflatbush"
+ ],
+ "failed_areas": {},
+ "stale_2d": [],
+ "published": true,
+ "fetched": false,
+ "version": "20261220r1726",
+ "readers": [],
+ "took_s": 343,
+ "finished": "2026-12-20T17:32:07Z"
+}
