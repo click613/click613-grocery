@@ -12,9 +12,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "full = read every store; no-fetch = rebuild from the saved reads (quick test, no store is contacted)"
+        description: "full = read every store; mcg-only = read MyCloudGrocer stores only; no-fetch = rebuild saved reads"
         type: choice
-        options: [full, no-fetch]
+        options: [full, mcg-only, no-fetch]
         default: full
 
 permissions:
@@ -80,7 +80,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - name: Test public catalog reader
+        run: python -m unittest discover -s pipeline/tests
+
       - name: Install browser for the store readers
+        if: github.event_name != 'workflow_dispatch' || inputs.mode == 'full'
         run: |
           npm install --no-audit --no-fund
           npx playwright install --with-deps chromium
@@ -89,7 +93,12 @@ jobs:
         id: run
         run: |
           MODE="${{ github.event.inputs.mode || 'full' }}"
-          if [ "$MODE" = "no-fetch" ]; then python pipeline/run_all.py --no-fetch; else python pipeline/run_all.py; fi
+          case "$MODE" in
+            full) python pipeline/run_all.py ;;
+            mcg-only) python pipeline/run_all.py --mcg-only ;;
+            no-fetch) python pipeline/run_all.py --no-fetch ;;
+            *) echo "Unknown refresh mode" >&2; exit 2 ;;
+          esac
 
       # Deploy whatever was built, even when an area is stale, so the fresh areas still go live.
       - name: Upload site

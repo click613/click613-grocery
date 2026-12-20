@@ -24,6 +24,8 @@ def main():
              + str(st.get("stale_after_hours", 48)) + " hours old.", ""]
     nofetch = os.environ.get("C613_NO_NETWORK") == "1"
     if nofetch: lines += ["This was a **no-fetch** run (rebuilt from the saved reads; no store was contacted), so no store shows as refreshed.", ""]
+    mcg_only = os.environ.get("C613_MCG_ONLY") == "1"
+    if mcg_only: lines += ["This was a **MyCloudGrocer-only** recovery. Other store readers were not run; their last confirmed timestamps are unchanged.", ""]
     lines += ["| Area | Last updated (ET date) | Age (h) | Status | Stores that kept older prices this run |", "|---|---|---|---|---|"]
     for a in st.get("areas", []):
         why = ""
@@ -34,8 +36,8 @@ def main():
         lines.append(f"| {a.get('name')} | {a.get('last_updated_date_et')} | {a.get('age_hours')} | {state}{why} | {kept} |")
     lines += ["", "Bot API built: " + str(st.get("bot_api_built")), ""]
     if crashed: lines += ["Steps that crashed: " + ", ".join(crashed), ""]
-    lines += ["A store listed in the last column could not be read this run (site down, changed, or blocking the server); "
-              "it keeps its previous prices and shows its own date. See the run log for the reader's last line.", ""]
+    lines += ["Stores listed in the last column keep their previous prices and dates because a read failed its checks "
+              "or the reader did not run. See the run log for details.", ""]
     md = "\n".join(lines)
     os.makedirs(os.path.join(ROOT, "status"), exist_ok=True)
     open(os.path.join(ROOT, "status", "STATUS.md"), "w").write(md)

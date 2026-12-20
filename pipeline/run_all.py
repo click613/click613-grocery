@@ -15,6 +15,7 @@ Steps
 A store whose read fails keeps its previous prices and its own date (the readers' 70% safety rule), so one bad store never empties a page.
 Exit code: 0 = all areas fresh, 1 = at least one area is stale (older than 2 days) or a step crashed."""
 import os, sys, json, time, subprocess, datetime
+from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); PROJ = os.path.join(ROOT, "projects")
 PY = sys.executable
 
@@ -42,18 +43,42 @@ def last_json(out):
             except ValueError: pass
     return None
 
+def repair_mcg(env):
+    # Passaic shares Grand & Essex from Teaneck. Do not contact that store twice.
+    projects = ('grocery-compare', 'grocery-brooklyn', 'grocery-fivetowns', 'grocery-queens',
+                'grocery-monsey', 'grocery-kj', 'grocery-teaneck')
+    def read(project):
+        rc, out = run([PY, f'projects/{project}/fetch_mcg.py'], 2400, env)
+        try:
+            rows = json.loads(out.strip().splitlines()[-1])
+        except (IndexError, ValueError):
+            rows = []
+        log(project, 'catalogs accepted:', ', '.join(m['store'] for m in rows if 'checked' in m) or 'none')
+        return rc if rc not in (0, 4) else (0 if any('checked' in m for m in rows) else 1)
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        results = list(pool.map(read, projects))
+    return 0 if not any(results) else 1
+
+
 def main():
     args = sys.argv[1:]
     no_fetch = "--no-fetch" in args
+    mcg_only = "--mcg-only" in args
+    if no_fetch and mcg_only:
+        raise ValueError("choose either --no-fetch or --mcg-only")
+    rebuild = no_fetch or mcg_only
     env = dict(os.environ)
     env.setdefault("C613_WORK", PROJ)
     env.setdefault("C613_RUN_STARTED", datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000"))
     if no_fetch: env["C613_NO_NETWORK"] = "1"
-    os.environ.update({k: env[k] for k in ("C613_WORK", "C613_RUN_STARTED")})
+    if mcg_only: env["C613_MCG_ONLY"] = "1"
+    os.environ.update({k: env[k] for k in ("C613_WORK", "C613_RUN_STARTED", "C613_MCG_ONLY") if k in env})
     steps = {}
     subprocess.run([PY, os.path.join(HERE, "seed.py")], cwd=ROOT)   # big data files kept compressed in git (only fills missing ones)
     if "--only-assemble" not in args:
-        nf = ["--no-fetch"] if no_fetch else []
+        if mcg_only:
+            steps["mcg_readers"] = {"rc": repair_mcg(env)}
+        nf = ["--no-fetch"] if rebuild else []
         # 1) the 10 areas (readers ~35 min, then builds)
         rc, out = run(["timeout", "-k", "30", "4500", PY, "projects/grocery-daily/refresh_all.py"] + nf, 4500, env)
         res = last_json(out) or {}
@@ -72,7 +97,7 @@ def main():
             rc, out = run(["timeout", "-k", "10", "900", PY, "projects/grocery-compare/refresh.py", "--no-fetch"], 900, env)
         steps["lakewood"] = {"rc": rc}
         # 3) bot API
-        bargs = ["--no-eruv"] if no_fetch else []
+        bargs = ["--no-eruv"] if rebuild else []
         rc, out = run(["timeout", "-k", "10", "1500", PY, "projects/grocery-bot-api/build_api.py"] + bargs, 1500, env)
         steps["bot_api"] = {"rc": rc}
     # 4) ./site
