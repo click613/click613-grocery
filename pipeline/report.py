@@ -7,6 +7,8 @@ Writes  status/status.json + status/STATUS.md (committed to the repo by the work
 Existing area and crash exit semantics are unchanged. Store-level freshness is reported separately."""
 import os, sys, json, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+from fetch_errors import collect
 
 def load(p, default=None):
     try: return json.load(open(os.path.join(ROOT, p)))
@@ -46,11 +48,15 @@ def main():
     if crashed: lines += ["Steps that crashed: " + ", ".join(crashed), ""]
     lines += ["Stores listed in the last column keep their previous prices and dates because a read failed its checks "
               "or the reader did not run. See the run log for details.", ""]
+    errors = collect(os.path.join(ROOT, "projects"))
+    if errors:
+        lines += ["Store read errors this run:", ""] + [f"- {e['store']} ({e['project']}): {e['error']}" for e in errors] + [""]
     md = "\n".join(lines)
     os.makedirs(os.path.join(ROOT, "status"), exist_ok=True)
     open(os.path.join(ROOT, "status", "STATUS.md"), "w").write(md)
     slim = {k: st.get(k) for k in ("generated", "run_started", "all_ok", "stale_areas", "bot_api_built", "store_freshness")}
     slim["crashed_steps"] = crashed
+    slim["fetch_errors"] = errors
     slim["areas"] = [{k: a.get(k) for k in ("area", "name", "last_updated", "last_updated_date_et", "age_hours", "stale", "stores_not_refreshed_this_run")}
                      for a in st.get("areas", [])]
     json.dump(slim, open(os.path.join(ROOT, "status", "status.json"), "w"), indent=1)
@@ -68,6 +74,8 @@ def main():
               + "; ".join(details))
     for c in crashed: print(f"::error title=Step crashed::{c}")
     print(md)
+    # printed after the report so the errors survive run_all's 40-line output tail
+    for e in errors: print(f"fetch error: {e['store']} ({e['project']}): {e['error']}")
     bad = bool(st.get("stale_areas")) or bool(crashed) or not st
     print(json.dumps({"ok": not bad, "stale_areas": st.get("stale_areas"), "crashed_steps": crashed}))
     return 1 if bad else 0

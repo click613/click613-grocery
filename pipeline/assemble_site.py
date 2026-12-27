@@ -115,6 +115,8 @@ def main():
               "stale_after_hours": STALE_HOURS, "all_ok": all(s.get("ok") for s in statuses),
               "stale_areas": [s["area"] for s in statuses if s.get("stale")], "areas": statuses}
     status["store_freshness"] = summarize(statuses, now, STALE_HOURS)
+    # a green area must not hide a stale store
+    status["all_ok"] = status["all_ok"] and status["store_freshness"]["all_stores_fresh"]
     try:
         status["bot_api_built"] = json.load(open(os.path.join(out, "bot-api", "api", "cities.json"))).get("built")
     except Exception: status["bot_api_built"] = None
