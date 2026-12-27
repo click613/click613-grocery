@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-27T16:30:21+00:00",
- "run_started": "2026-12-27T16:06:41+00:00",
- "all_ok": true,
+ "generated": "2026-12-27T18:42:02+00:00",
+ "run_started": "2026-12-27T18:39:43+00:00",
+ "all_ok": false,
  "stale_areas": [],
- "bot_api_built": "2026-12-27T16:29:46Z",
+ "bot_api_built": "2026-12-27T18:42:02Z",
  "store_freshness": {
   "store_count": 64,
-  "fresh_store_count": 41,
-  "stale_store_count": 23,
+  "fresh_store_count": 45,
+  "stale_store_count": 19,
   "stale_stores": [
    {
     "key": "aisle-one",
@@ -39,28 +39,10 @@
    },
    {
     "key": "evergreen",
-    "store_id": "evergreen:lakewood",
-    "name": "Evergreen Kosher",
-    "stale_areas": [
-     "lakewood"
-    ],
-    "needs_date": false
-   },
-   {
-    "key": "evergreen",
     "store_id": "evergreen:monsey",
     "name": "Evergreen Kosher Market",
     "stale_areas": [
      "monsey"
-    ],
-    "needs_date": false
-   },
-   {
-    "key": "foodex",
-    "store_id": "foodex",
-    "name": "Foodex",
-    "stale_areas": [
-     "lakewood"
     ],
     "needs_date": false
    },
@@ -99,15 +81,6 @@
     "name": "Glatt Mart",
     "stale_areas": [
      "bpflatbush"
-    ],
-    "needs_date": false
-   },
-   {
-    "key": "gourmet-glatt",
-    "store_id": "gourmet-glatt",
-    "name": "Gourmet Glatt",
-    "stale_areas": [
-     "lakewood"
     ],
     "needs_date": false
    },
@@ -175,15 +148,6 @@
     "needs_date": false
    },
    {
-    "key": "npgs",
-    "store_id": "npgs",
-    "name": "NPGS",
-    "stale_areas": [
-     "lakewood"
-    ],
-    "needs_date": false
-   },
-   {
     "key": "pomegranate",
     "store_id": "pomegranate",
     "name": "Pomegranate",
@@ -225,15 +189,24 @@
   "all_stores_fresh": false
  },
  "crashed_steps": [],
+ "fetch_errors": [],
  "areas": [
   {
    "area": "lakewood",
    "name": "Lakewood",
    "last_updated": "2026-12-27T11:29:19-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.0,
+   "age_hours": 2.2,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "Seasons Lakewood",
+    "Seasons Toms River",
+    "Nutmeg Kosher Market",
+    "Aisle 9 Lakewood",
+    "Aisle 9 Jackson",
+    "Super Stop",
+    "Kosher West",
+    "Kosher Village",
     "Evergreen Kosher",
     "Gourmet Glatt",
     "NPGS",
@@ -245,10 +218,23 @@
    "name": "Boro Park & Flatbush",
    "last_updated": "2026-12-27T11:16:10-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.2,
+   "age_hours": 2.4,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "Breadberry",
+    "Certo Market",
+    "Mega 53 Market",
     "Landau's Kosher Supermarket",
+    "Mountain Fruit",
+    "Einhorn's Supermarket",
+    "Paperific Supermarket",
+    "Fischman's Grocery",
+    "Wiesner's Market",
+    "Rubin's Grocery",
+    "Posner's Food Center",
+    "Appel's Grocery",
+    "Spot Kosher Market Boro Park",
+    "Kol Tuv Supermarket",
     "Moisha's Discount Supermarket",
     "Pomegranate",
     "Glatt Mart",
@@ -260,9 +246,15 @@
    "name": "Williamsburg",
    "last_updated": "2026-12-27T11:14:50-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 2.5,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "Rosemary Kosher Supermarket",
+    "All Fresh Supermarket",
+    "Schwartz Supermarket",
+    "Food Pyramid",
+    "Southside Food Plaza",
+    "Spot Kosher Market Williamsburg",
     "Hatzlacha Supermarket"
    ]
   },
@@ -271,9 +263,11 @@
    "name": "Crown Heights",
    "last_updated": "2026-12-27T11:13:22-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 2.5,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "The Market Place (KosherFamily)",
+    "Empire Kosher Supermarket",
     "Kahan's Superette"
    ]
   },
@@ -282,9 +276,10 @@
    "name": "Five Towns",
    "last_updated": "2026-12-27T11:10:39-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 2.5,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "Seasons Lawrence",
     "I & D Glatt Market",
     "Gourmet Glatt",
     "Rockaway Kosher"
@@ -295,9 +290,13 @@
    "name": "Monsey",
    "last_updated": "2026-12-27T11:21:56-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.1,
+   "age_hours": 2.3,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "Rockland Kosher Supermarket",
+    "Pineapple Supermarket",
+    "Madanim Supermarket",
+    "NPGS Door2Door (delivery)",
     "Evergreen Kosher Market",
     "Wesley Kosher",
     "Monsey Glatt",
@@ -309,9 +308,11 @@
    "name": "KJ / Monroe",
    "last_updated": "2026-12-27T11:11:11-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 2.5,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "Landau's Supermarket KJ",
+    "Healthway Shop (health food)",
     "Gesheft",
     "Refresh Supermarket"
    ]
@@ -321,9 +322,11 @@
    "name": "Teaneck / Bergenfield",
    "last_updated": "2026-12-27T11:15:01-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 2.5,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "Grand & Essex Market",
+    "Food Showcase",
     "Glatt Express",
     "Cedar Market"
    ]
@@ -333,9 +336,11 @@
    "name": "Passaic / Clifton",
    "last_updated": "2026-12-27T11:15:01-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 2.5,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "Food Showcase",
+    "Grand & Essex Market",
     "Aisle One",
     "Glatt Express",
     "Cedar Market"
@@ -346,9 +351,11 @@
    "name": "Queens (Kew Gardens Hills)",
    "last_updated": "2026-12-27T11:14:11-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 2.5,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "Seasons Queens",
+    "Wasserman Supermarket",
     "Aron's Kissena Farms"
    ]
   },
@@ -357,9 +364,10 @@
    "name": "Far Rockaway",
    "last_updated": "2026-12-27T11:10:39-05:00",
    "last_updated_date_et": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 2.5,
    "stale": false,
    "stores_not_refreshed_this_run": [
+    "Seasons Lawrence",
     "Rockaway Kosher",
     "Gourmet Glatt"
    ]
