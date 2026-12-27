@@ -49,6 +49,8 @@ def repair_mcg(env):
                 'grocery-monsey', 'grocery-kj', 'grocery-teaneck')
     def read(project):
         rc, out = run([PY, f'projects/{project}/fetch_mcg.py'], 2400, env)
+        with open(os.path.join(PROJ, project, 'daily_fetch_mcg.log'), 'w') as f:
+            f.write(out)
         try:
             rows = json.loads(out.strip().splitlines()[-1])
         except (IndexError, ValueError):

@@ -36,9 +36,11 @@ def main():
                                          stdout=lf, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, start_new_session=True)))
     procs = [] if "--no-fetch" in sys.argv else [subprocess.Popen([sys.executable, os.path.join(HERE, s)], cwd=HERE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
              for s in ("fetch_mcg.py", "fetch_kv.py")]
-    for p in procs:
+    for name, p in zip(("fetch_mcg", "fetch_kv"), procs):
         try: out, _ = p.communicate(timeout=600)
         except subprocess.TimeoutExpired: p.kill(); out = "timeout"
+        # kept so pipeline/report.py can list read errors (scrubbed there)
+        with open(os.path.join(HERE, f"daily_{name}.log"), "w") as f: f.write(out or "")
         log("fetch:", (out or "").strip().splitlines()[-1][:600] if out else "no output")
     while time.time() - t0 < V2_DEADLINE and any(p.poll() is None for _, p in v2): time.sleep(5)
     for key, p in v2:
