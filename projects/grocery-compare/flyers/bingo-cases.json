@@ -1,0 +1,94 @@
+{
+ "store": "Bingo Wholesale - Deals by the Case",
+ "key": "bingo-cases",
+ "town": "Lakewood",
+ "address": "1900 Shorrock Street, Lakewood NJ",
+ "source": "Store weekly flyer",
+ "source_url": "",
+ "valid_from": "2026-12-30",
+ "valid_to": "2027-01-05",
+ "read_at": "2026-12-31T15:23:00-05:00",
+ "note": "While supplies last; quantities may be limited.",
+ "items": [
+  {
+   "name": "Plastic cups, case",
+   "brand": "",
+   "size": "12/100, 7 oz",
+   "price": 8.99,
+   "price_text": "$8.99",
+   "deal": ""
+  },
+  {
+   "name": "6 inch white plastic plates, case",
+   "brand": "",
+   "size": "8/100",
+   "price": 13.99,
+   "price_text": "$13.99",
+   "deal": "Microwave safe"
+  },
+  {
+   "name": "7 inch white plastic plates, case",
+   "brand": "",
+   "size": "8/100",
+   "price": 15.99,
+   "price_text": "$15.99",
+   "deal": "Microwave safe"
+  },
+  {
+   "name": "9 inch plastic plates, case",
+   "brand": "",
+   "size": "4/100",
+   "price": 11.99,
+   "price_text": "$11.99",
+   "deal": ""
+  },
+  {
+   "name": "12 oz plastic bowls, case",
+   "brand": "",
+   "size": "8/100",
+   "price": 13.99,
+   "price_text": "$13.99",
+   "deal": ""
+  },
+  {
+   "name": "Half size deep steam table aluminum pans (9x13), case",
+   "brand": "",
+   "size": "100 ct",
+   "price": 27.99,
+   "price_text": "$27.99",
+   "deal": ""
+  },
+  {
+   "name": "Half size cookie sheet, case (Propack)",
+   "brand": "",
+   "size": "50 ct",
+   "price": 34.99,
+   "price_text": "$34.99",
+   "deal": ""
+  },
+  {
+   "name": "Facial tissues, case (Reeflex)",
+   "brand": "",
+   "size": "24 boxes, 230 ct",
+   "price": 19.99,
+   "price_text": "$19.99",
+   "deal": ""
+  },
+  {
+   "name": "Seltzer, case (Blupantry)",
+   "brand": "",
+   "size": "12 ct",
+   "price": 5.49,
+   "price_text": "$5.49",
+   "deal": ""
+  },
+  {
+   "name": "Chocolate leben, case (Mehadrin)",
+   "brand": "",
+   "size": "12 pk",
+   "price": 10.49,
+   "price_text": "$10.49",
+   "deal": ""
+  }
+ ]
+}

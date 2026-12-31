@@ -1,0 +1,1166 @@
+{
+ "store": "Moisha's Supermarket - Howell",
+ "key": "moisha-howell",
+ "town": "Howell location only",
+ "address": "4861 US-9, Howell NJ 07731",
+ "source": "Store weekly flyer",
+ "source_url": "",
+ "valid_from": "2026-12-30",
+ "valid_to": "2027-01-05",
+ "read_at": "2026-12-31T15:23:00-05:00",
+ "note": "Howell only.",
+ "items": [
+  {
+   "name": "Seven layer cake (Stern's)",
+   "brand": "",
+   "size": "20 oz",
+   "price": 5.99,
+   "price_text": "$5.99",
+   "deal": ""
+  },
+  {
+   "name": "Sesame sticks (Chesky's)",
+   "brand": "",
+   "size": "3 pack",
+   "price": 1.99,
+   "price_text": "$1.99",
+   "deal": ""
+  },
+  {
+   "name": "Mini apple turnovers (Chesky's)",
+   "brand": "",
+   "size": "",
+   "price": 5.99,
+   "price_text": "$5.99",
+   "deal": ""
+  },
+  {
+   "name": "Regular pizza with free French fries (Pizza Corner)",
+   "brand": "",
+   "size": "",
+   "price": 17.99,
+   "price_text": "$17.99",
+   "deal": ""
+  },
+  {
+   "name": "Tulips (Blossoms)",
+   "brand": "",
+   "size": "10 stem bunch",
+   "price": 8.99,
+   "price_text": "$8.99",
+   "deal": ""
+  },
+  {
+   "name": "Vegetable roll (Simply Sushi)",
+   "brand": "",
+   "size": "Buy 2 get 1 free",
+   "price": 6.95,
+   "price_text": "$6.95",
+   "deal": ""
+  },
+  {
+   "name": "Alaska roll (Simply Sushi)",
+   "brand": "",
+   "size": "Buy 2 get 1 free",
+   "price": 7.95,
+   "price_text": "$7.95",
+   "deal": ""
+  },
+  {
+   "name": "Godzilla tempura (Simply Sushi)",
+   "brand": "",
+   "size": "Buy 2 get 1 free",
+   "price": 14.95,
+   "price_text": "$14.95",
+   "deal": ""
+  },
+  {
+   "name": "Volcano roll (Simply Sushi)",
+   "brand": "",
+   "size": "Buy 2 get 1 free",
+   "price": 16.95,
+   "price_text": "$16.95",
+   "deal": ""
+  },
+  {
+   "name": "Small platter (Simply Sushi)",
+   "brand": "",
+   "size": "Buy 2 get 1 free",
+   "price": 49.99,
+   "price_text": "$49.99",
+   "deal": ""
+  },
+  {
+   "name": "Salmon, whole side",
+   "brand": "",
+   "size": "",
+   "price": 9.49,
+   "price_text": "$9.49/lb",
+   "deal": ""
+  },
+  {
+   "name": "Tuna steaks",
+   "brand": "",
+   "size": "",
+   "price": 10.99,
+   "price_text": "$10.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Scottish salmon",
+   "brand": "",
+   "size": "",
+   "price": 14.99,
+   "price_text": "$14.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Marinated eggplant (Prime Gourmet)",
+   "brand": "",
+   "size": "7 oz",
+   "price": 3.49,
+   "price_text": "$3.49",
+   "deal": ""
+  },
+  {
+   "name": "Babaganush (Prime Gourmet)",
+   "brand": "",
+   "size": "7 oz",
+   "price": 3.49,
+   "price_text": "$3.49",
+   "deal": ""
+  },
+  {
+   "name": "Jalapeno dip (Prime Gourmet)",
+   "brand": "",
+   "size": "7 oz",
+   "price": 3.49,
+   "price_text": "$3.49",
+   "deal": ""
+  },
+  {
+   "name": "Baby corn salad (Prime Gourmet)",
+   "brand": "",
+   "size": "14 oz",
+   "price": 3.79,
+   "price_text": "$3.79",
+   "deal": ""
+  },
+  {
+   "name": "Deli roll",
+   "brand": "",
+   "size": "",
+   "price": 11.99,
+   "price_text": "$11.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Smoked turkey breast (Meal Mart)",
+   "brand": "",
+   "size": "",
+   "price": 11.99,
+   "price_text": "$11.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Salami (Meal Mart)",
+   "brand": "",
+   "size": "",
+   "price": 9.99,
+   "price_text": "$9.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Complete pods (Cascade)",
+   "brand": "",
+   "size": "93 ct",
+   "price": 14.99,
+   "price_text": "$14.99",
+   "deal": "Limit 4"
+  },
+  {
+   "name": "Grip N Zip freezer bags (Kitchen Selection)",
+   "brand": "",
+   "size": "45 ct",
+   "price": 2.29,
+   "price_text": "$2.29",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Counter covers, large (26 ct) or extra large (18 ct) (Plastic House)",
+   "brand": "",
+   "size": "Limit 6 of each",
+   "price": 3.79,
+   "price_text": "$3.79",
+   "deal": ""
+  },
+  {
+   "name": "9 oz plastic cups (K&C)",
+   "brand": "",
+   "size": "80 ct",
+   "price": 1.29,
+   "price_text": "$1.29",
+   "deal": "Limit 1 case; case of 12 $14.99"
+  },
+  {
+   "name": "9 inch white plastic plates (Cuisine)",
+   "brand": "",
+   "size": "case of 400 (4 x 100 ct)",
+   "price": 10.49,
+   "price_text": "$10.49",
+   "deal": "Limit 2 cases"
+  },
+  {
+   "name": "7 section candy, nut and chocolate octagon tray (The Choco Shoppe)",
+   "brand": "",
+   "size": "",
+   "price": 22.99,
+   "price_text": "$22.99",
+   "deal": ""
+  },
+  {
+   "name": "The Choco Peanut circlet (The Choco Shoppe)",
+   "brand": "",
+   "size": "",
+   "price": 54.99,
+   "price_text": "$54.99",
+   "deal": ""
+  },
+  {
+   "name": "Espresso on the rocks (The Choco Shoppe)",
+   "brand": "",
+   "size": "",
+   "price": 3.49,
+   "price_text": "$3.49",
+   "deal": ""
+  },
+  {
+   "name": "Orange peppers",
+   "brand": "",
+   "size": "",
+   "price": 1.99,
+   "price_text": "$1.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Pomegranates",
+   "brand": "",
+   "size": "",
+   "price": null,
+   "price_text": "2/$5.00",
+   "deal": ""
+  },
+  {
+   "name": "California loose carrots",
+   "brand": "",
+   "size": "",
+   "price": 0.79,
+   "price_text": "$0.79/lb",
+   "deal": ""
+  },
+  {
+   "name": "Romaine (Bodek)",
+   "brand": "",
+   "size": "20 oz",
+   "price": 10.99,
+   "price_text": "$10.99",
+   "deal": ""
+  },
+  {
+   "name": "Large Cortland apples",
+   "brand": "",
+   "size": "",
+   "price": 0.99,
+   "price_text": "$0.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Butternut squash",
+   "brand": "",
+   "size": "",
+   "price": 0.79,
+   "price_text": "$0.79/lb",
+   "deal": ""
+  },
+  {
+   "name": "Garlic mayo (Chickies)",
+   "brand": "",
+   "size": "12 oz",
+   "price": 4.49,
+   "price_text": "$4.49",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Chicken legs (David Elliot)",
+   "brand": "",
+   "size": "",
+   "price": 2.29,
+   "price_text": "$2.29/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chicken cutlets (David Elliot)",
+   "brand": "",
+   "size": "",
+   "price": 5.99,
+   "price_text": "$5.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chicken thighs (family pack) (KJ)",
+   "brand": "",
+   "size": "",
+   "price": 2.69,
+   "price_text": "$2.69/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chicken drumsticks (family pack) (KJ)",
+   "brand": "",
+   "size": "",
+   "price": 3.19,
+   "price_text": "$3.19/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chicken cutlets (family pack) (KJ)",
+   "brand": "",
+   "size": "",
+   "price": 6.79,
+   "price_text": "$6.79/lb",
+   "deal": ""
+  },
+  {
+   "name": "Dark chicken capons (family pack) (KJ)",
+   "brand": "",
+   "size": "",
+   "price": 5.99,
+   "price_text": "$5.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Extra thin n trimmed chicken cutlets (family pack) (Marvid-Hisachdus)",
+   "brand": "",
+   "size": "",
+   "price": 8.99,
+   "price_text": "$8.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chicken tenders (family pack) (Marvid-Hisachdus)",
+   "brand": "",
+   "size": "",
+   "price": 7.99,
+   "price_text": "$7.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Ground chicken (family pack) (Marvid-Hisachdus)",
+   "brand": "",
+   "size": "",
+   "price": 5.99,
+   "price_text": "$5.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Turkey breast on the bone with wing (Marvid-Hisachdus)",
+   "brand": "",
+   "size": "",
+   "price": 2.99,
+   "price_text": "$2.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Turkey legs (Marvid-Hisachdus)",
+   "brand": "",
+   "size": "",
+   "price": 2.99,
+   "price_text": "$2.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chicken cutlets (family pack) (Weissmandl)",
+   "brand": "",
+   "size": "",
+   "price": 5.99,
+   "price_text": "$5.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chicken legs (family pack) (Weissmandl)",
+   "brand": "",
+   "size": "",
+   "price": 2.29,
+   "price_text": "$2.29/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chicken rib steak (family pack) (Weissmandl)",
+   "brand": "",
+   "size": "",
+   "price": 4.99,
+   "price_text": "$4.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Skinless chicken legs (family pack) (Weissmandl)",
+   "brand": "",
+   "size": "",
+   "price": 3.49,
+   "price_text": "$3.49/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chicken wings (family pack) (Marvid-Hisachdus or Weissmandl)",
+   "brand": "",
+   "size": "",
+   "price": 1.99,
+   "price_text": "$1.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chicken bones (family pack) (Marvid-Hisachdus or Weissmandl)",
+   "brand": "",
+   "size": "",
+   "price": 1.19,
+   "price_text": "$1.19/lb",
+   "deal": ""
+  },
+  {
+   "name": "Tender stew meat, grain finished (Tevya's Ranch)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 5.99,
+   "price_text": "$5.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Shank kolichel, grain finished (Tevya's Ranch)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 6.99,
+   "price_text": "$6.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Imitation cheek meat, grain finished (Tevya's Ranch)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 8.99,
+   "price_text": "$8.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "2nd cut brisket, grain finished (Tevya's Ranch)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 10.99,
+   "price_text": "$10.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Premium cholent meat, grain finished (Tevya's Ranch)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 10.99,
+   "price_text": "$10.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Black Angus club steak (family pack), grain finished (Tevya's Ranch)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 12.99,
+   "price_text": "$12.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Black Angus chuck eye roast, grain finished (Tevya's Ranch)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 11.99,
+   "price_text": "$11.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Black Angus 1st cut brisket, grain finished (Tevya's Ranch)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 9.99,
+   "price_text": "$9.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Mixed grind (Tevya's Ranch)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 3.99,
+   "price_text": "$3.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Pickled corned beef (2nd cut brisket) (Gourmet oven ready)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 10.99,
+   "price_text": "$10.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Pastrami (2nd cut brisket) (Gourmet oven ready)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 10.99,
+   "price_text": "$10.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Pickled dark chicken roast (Gourmet oven ready)",
+   "brand": "",
+   "size": "Weissmandl",
+   "price": 5.99,
+   "price_text": "$5.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Pastrami dark chicken roast (Gourmet oven ready)",
+   "brand": "",
+   "size": "Weissmandl",
+   "price": 6.99,
+   "price_text": "$6.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Smoked BBQ 2nd cut brisket (Gourmet oven ready)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 11.99,
+   "price_text": "$11.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Breaded chicken cutlets (Gourmet oven ready)",
+   "brand": "",
+   "size": "Hisachdus",
+   "price": 9.99,
+   "price_text": "$9.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Onion coated chicken fingers (Gourmet oven ready)",
+   "brand": "",
+   "size": "Hisachdus",
+   "price": 8.99,
+   "price_text": "$8.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Baby chicken shawarma (Gourmet oven ready)",
+   "brand": "",
+   "size": "",
+   "price": 6.99,
+   "price_text": "$6.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Seasoned dark chicken cutlets, assorted varieties (Gourmet oven ready)",
+   "brand": "",
+   "size": "Weissmandl",
+   "price": 7.99,
+   "price_text": "$7.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Arayes (Gourmet oven ready)",
+   "brand": "",
+   "size": "Weissmandl-Bet Yosef Glatt",
+   "price": 8.99,
+   "price_text": "$8.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Marinated chicken wings, assorted varieties (Gourmet oven ready)",
+   "brand": "",
+   "size": "",
+   "price": 1.99,
+   "price_text": "$1.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Club steak (family pack) (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 17.99,
+   "price_text": "$17.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Delmonico club roast (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 17.99,
+   "price_text": "$17.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Shabbos meat (middle chuck) (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 15.99,
+   "price_text": "$15.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chuck eye roast (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 15.99,
+   "price_text": "$15.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "French roast (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 24.99,
+   "price_text": "$24.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "1st cut brisket (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 10.99,
+   "price_text": "$10.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "2nd cut brisket (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 18.99,
+   "price_text": "$18.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Flanken points (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 6.99,
+   "price_text": "$6.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Pickled corned beef (deckle) (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 10.99,
+   "price_text": "$10.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Pastrami (deckle) (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 11.99,
+   "price_text": "$11.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Navel pastrami (BYL-Eckstein/Twerski)",
+   "brand": "",
+   "size": "",
+   "price": 9.99,
+   "price_text": "$9.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Chuck eye roast (Solomon's-Skver USA Choice)",
+   "brand": "",
+   "size": "",
+   "price": 16.99,
+   "price_text": "$16.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Shabbos meat (middle chuck) (Solomon's-Skver USA Choice)",
+   "brand": "",
+   "size": "",
+   "price": 16.99,
+   "price_text": "$16.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Delmonico club roast (Solomon's-Skver USA Choice)",
+   "brand": "",
+   "size": "",
+   "price": 17.99,
+   "price_text": "$17.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Club steak (family pack) (Solomon's-Skver USA Choice)",
+   "brand": "",
+   "size": "",
+   "price": 17.99,
+   "price_text": "$17.99/lb",
+   "deal": ""
+  },
+  {
+   "name": "Apple sauce squeeze pouch (Unger's)",
+   "brand": "",
+   "size": "6 pack",
+   "price": 2.99,
+   "price_text": "$2.99",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Canola oil (Nutola)",
+   "brand": "",
+   "size": "96 oz",
+   "price": 5.99,
+   "price_text": "$5.99",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "High gluten flour (Wonder Mills)",
+   "brand": "",
+   "size": "6 lb",
+   "price": 6.79,
+   "price_text": "$6.79",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Mini mandelin (Osem)",
+   "brand": "",
+   "size": "14.1 oz",
+   "price": 3.79,
+   "price_text": "$3.79",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Spaghetti, angel hair spaghetti or fettuccini (Haddar)",
+   "brand": "",
+   "size": "16 oz",
+   "price": 0.79,
+   "price_text": "$0.79",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Avocado oil spray (Chosen)",
+   "brand": "",
+   "size": "Limit 6",
+   "price": 4.99,
+   "price_text": "$4.99",
+   "deal": ""
+  },
+  {
+   "name": "Chestnuts (Oneg)",
+   "brand": "",
+   "size": "3 oz",
+   "price": 0.89,
+   "price_text": "$0.89",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Grape juice (Haddar)",
+   "brand": "",
+   "size": "64 oz",
+   "price": 3.99,
+   "price_text": "$3.99",
+   "deal": "Limit 2 cases; case of 8 $30.99"
+  },
+  {
+   "name": "Apricot preserves (Gefen)",
+   "brand": "",
+   "size": "15.5 oz",
+   "price": 2.49,
+   "price_text": "$2.49",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Duck sauce (Gold's)",
+   "brand": "",
+   "size": "40 oz",
+   "price": 3.49,
+   "price_text": "$3.49",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Tehina (Incredible)",
+   "brand": "",
+   "size": "16 oz",
+   "price": 2.99,
+   "price_text": "$2.99",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Tomato sauce (Hunt's)",
+   "brand": "",
+   "size": "15 oz",
+   "price": null,
+   "price_text": "4/$5.00",
+   "deal": "Limit 8"
+  },
+  {
+   "name": "Creamy peanut butter (Skippy)",
+   "brand": "",
+   "size": "16.3 oz",
+   "price": 2.29,
+   "price_text": "$2.29",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Tea: chamomile, fruit galore, mango/passion, strawberry burst, berry nectar or red raspberry (Wissotzky)",
+   "brand": "",
+   "size": "20 ct",
+   "price": null,
+   "price_text": "2/$4.49",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "White quinoa (Labonne)",
+   "brand": "",
+   "size": "12 oz bag",
+   "price": 2.49,
+   "price_text": "$2.49",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Whole hearts of palm (Lieber's)",
+   "brand": "",
+   "size": "14 oz",
+   "price": null,
+   "price_text": "3/$5.00",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Graham cracker pie crust (Lieber's)",
+   "brand": "",
+   "size": "6 oz",
+   "price": null,
+   "price_text": "2/$3.00",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Snackers (Shwartz)",
+   "brand": "",
+   "size": "13.7 oz",
+   "price": 2.49,
+   "price_text": "$2.49",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Peanut butter bites, chocolate or caramel (Chewzy)",
+   "brand": "",
+   "size": "4 oz",
+   "price": 2.39,
+   "price_text": "$2.39",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Bloomeos, all varieties (Blooms)",
+   "brand": "",
+   "size": "20 oz",
+   "price": 3.59,
+   "price_text": "$3.59",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Chocolate Minios, chocolate or vanilla (Lieber's)",
+   "brand": "",
+   "size": "7 oz",
+   "price": 1.89,
+   "price_text": "$1.89",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Corn pops, original or light (Kitov)",
+   "brand": "",
+   "size": "4.5 oz",
+   "price": 1.59,
+   "price_text": "$1.59",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Mini mix chocolates (Elite)",
+   "brand": "",
+   "size": "12.2 oz",
+   "price": 8.99,
+   "price_text": "$8.99",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Soft baked cookies, chocolate chip or double chocolate chip (Haddar)",
+   "brand": "",
+   "size": "10 oz",
+   "price": 2.99,
+   "price_text": "$2.99",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Popcorn (Pop N Low)",
+   "brand": "",
+   "size": "9 oz",
+   "price": 2.99,
+   "price_text": "$2.99",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Tortilla chips (Chuster)",
+   "brand": "",
+   "size": "Limit 64 (1 case) of each",
+   "price": null,
+   "price_text": "3/$1.00",
+   "deal": ""
+  },
+  {
+   "name": "Super Chips sour cream & onion or hot sauce wheels (Candy Choice)",
+   "brand": "",
+   "size": ".75 oz",
+   "price": null,
+   "price_text": "2/$1.00",
+   "deal": "Limit 2 cases of each; case of 40 $16.99"
+  },
+  {
+   "name": "Family pack sourdough pretzel nuggets (Bakol)",
+   "brand": "",
+   "size": "Limit 6",
+   "price": 3.99,
+   "price_text": "$3.99",
+   "deal": ""
+  },
+  {
+   "name": "Swizzies family pack, original or sour (Chewzy)",
+   "brand": "",
+   "size": "9 oz",
+   "price": 2.49,
+   "price_text": "$2.49",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Marshmallows, original only (Paskesz)",
+   "brand": "",
+   "size": "8 oz",
+   "price": 2.89,
+   "price_text": "$2.89",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "LA hit bar original (red) (Klik)",
+   "brand": "",
+   "size": "1.23 oz",
+   "price": null,
+   "price_text": "5/$6.00",
+   "deal": "Limit 20"
+  },
+  {
+   "name": "Pizza, original (Amnon's)",
+   "brand": "",
+   "size": "Limit 6",
+   "price": 9.99,
+   "price_text": "$9.99",
+   "deal": ""
+  },
+  {
+   "name": "Broccoli florets (B'Gan)",
+   "brand": "",
+   "size": "24 oz",
+   "price": 4.99,
+   "price_text": "$4.99",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "5 Minute Fries (McCain)",
+   "brand": "",
+   "size": "Limit 6",
+   "price": 2.99,
+   "price_text": "$2.99",
+   "deal": ""
+  },
+  {
+   "name": "Crushed garlic cubes (Gefen)",
+   "brand": "",
+   "size": "Limit 6",
+   "price": 2.19,
+   "price_text": "$2.19",
+   "deal": ""
+  },
+  {
+   "name": "Rich Whip whipped topping (Rich's)",
+   "brand": "",
+   "size": "8 oz",
+   "price": 1.29,
+   "price_text": "$1.29",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Breaded cauliflower (Beleaves)",
+   "brand": "",
+   "size": "17.6 oz",
+   "price": 5.29,
+   "price_text": "$5.29",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "\"Mom's\" knishes (Vegi Chef)",
+   "brand": "",
+   "size": "12 pk",
+   "price": 7.99,
+   "price_text": "$7.99",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Pancakes (Haddar)",
+   "brand": "",
+   "size": "Limit 6",
+   "price": 3.79,
+   "price_text": "$3.79",
+   "deal": ""
+  },
+  {
+   "name": "Fun shape chicken & turkey nuggets (Meal Mart)",
+   "brand": "",
+   "size": "2 lb",
+   "price": 9.99,
+   "price_text": "$9.99",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Flounder fillet (Upstream)",
+   "brand": "",
+   "size": "14 oz",
+   "price": 4.49,
+   "price_text": "$4.49",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Diced dragon fruit, peaches or apricots (Beleaves)",
+   "brand": "",
+   "size": "17.64 oz",
+   "price": 2.29,
+   "price_text": "$2.29",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "\"Betty Crocker\" pizza dough, mezonos or hamotzei (Mechel's)",
+   "brand": "",
+   "size": "16 oz",
+   "price": 4.99,
+   "price_text": "$4.99",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Strawberries (Mother's)",
+   "brand": "",
+   "size": "16 oz",
+   "price": 3.39,
+   "price_text": "$3.39",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Vanilla ice cream bar (Klein's)",
+   "brand": "",
+   "size": "6 pack",
+   "price": 7.49,
+   "price_text": "$7.49",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Shredded cheese, mozzarella or pizza (Haolam)",
+   "brand": "",
+   "size": "2 lb",
+   "price": 8.99,
+   "price_text": "$8.99",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Whipped cream cheese (Givat)",
+   "brand": "",
+   "size": "8 oz",
+   "price": 2.79,
+   "price_text": "$2.79",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Orange juice, original only (Lakewood)",
+   "brand": "",
+   "size": "59 oz",
+   "price": 3.99,
+   "price_text": "$3.99",
+   "deal": "Limit 2 cases; case of 8 $30.99"
+  },
+  {
+   "name": "American cheese, white or yellow (Haolam)",
+   "brand": "",
+   "size": "12 oz",
+   "price": 3.99,
+   "price_text": "$3.99",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Low fat yogurts, all varieties (Mehadrin)",
+   "brand": "",
+   "size": "6 oz",
+   "price": null,
+   "price_text": "5/$6.00",
+   "deal": "Limit 10 of each"
+  },
+  {
+   "name": "Coleslaw, original or sugar free (Golden Taste)",
+   "brand": "",
+   "size": "14 oz",
+   "price": null,
+   "price_text": "2/$5.00",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Creamy Greek blends, all flavors (Norman's)",
+   "brand": "",
+   "size": "5.3 oz",
+   "price": null,
+   "price_text": "6/$7.00",
+   "deal": "Limit 12 of each"
+  },
+  {
+   "name": "Horseradish: original, extra strong or triple strong (Golden Taste)",
+   "brand": "",
+   "size": "15 oz",
+   "price": 2.99,
+   "price_text": "$2.99",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Hummus, all varieties (Holy Hummus)",
+   "brand": "",
+   "size": "10 oz",
+   "price": 2.69,
+   "price_text": "$2.69",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Madbucha, Turkish dip, grilled eggplant, sauteed eggplant or homestyle matbucha (Sonny & Joe's)",
+   "brand": "",
+   "size": "7 oz",
+   "price": 2.49,
+   "price_text": "$2.49",
+   "deal": "Limit 6 of each"
+  },
+  {
+   "name": "Chicken franks (Meal Mart)",
+   "brand": "",
+   "size": "12 oz",
+   "price": 3.49,
+   "price_text": "$3.49",
+   "deal": "Limit 6"
+  },
+  {
+   "name": "Pastrami (Solomon's)",
+   "brand": "",
+   "size": "6 oz",
+   "price": 5.99,
+   "price_text": "$5.99",
+   "deal": "Limit 6"
+  }
+ ]
+}
