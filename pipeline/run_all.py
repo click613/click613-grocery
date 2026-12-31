@@ -77,6 +77,8 @@ def main():
     os.environ.update({k: env[k] for k in ("C613_WORK", "C613_RUN_STARTED", "C613_MCG_ONLY") if k in env})
     steps = {}
     subprocess.run([PY, os.path.join(HERE, "seed.py")], cwd=ROOT)   # big data files kept compressed in git (only fills missing ones)
+    rc, _ = run([PY, os.path.join(HERE, "old_prices.py")], 120, env)   # dates old store prices; keeps them out of "Lowest" and Best sales
+    if rc: steps["old_prices"] = {"rc": rc}
     if "--only-assemble" not in args:
         if mcg_only:
             steps["mcg_readers"] = {"rc": repair_mcg(env)}
