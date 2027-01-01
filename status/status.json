@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-31T20:29:53+00:00",
- "run_started": "2026-12-31T20:27:18+00:00",
+ "generated": "2027-01-01T00:58:54+00:00",
+ "run_started": "2027-01-01T00:31:14+00:00",
  "all_ok": false,
  "stale_areas": [],
- "bot_api_built": "2026-12-31T20:29:53Z",
+ "bot_api_built": "2027-01-01T00:58:33Z",
  "store_freshness": {
   "store_count": 64,
-  "fresh_store_count": 44,
-  "stale_store_count": 20,
+  "fresh_store_count": 40,
+  "stale_store_count": 24,
   "stale_stores": [
    {
     "key": "aisle-one",
@@ -39,10 +39,28 @@
    },
    {
     "key": "evergreen",
+    "store_id": "evergreen:lakewood",
+    "name": "Evergreen Kosher",
+    "stale_areas": [
+     "lakewood"
+    ],
+    "needs_date": false
+   },
+   {
+    "key": "evergreen",
     "store_id": "evergreen:monsey",
     "name": "Evergreen Kosher Market",
     "stale_areas": [
      "monsey"
+    ],
+    "needs_date": false
+   },
+   {
+    "key": "foodex",
+    "store_id": "foodex",
+    "name": "Foodex",
+    "stale_areas": [
+     "lakewood"
     ],
     "needs_date": false
    },
@@ -85,20 +103,20 @@
     "needs_date": false
    },
    {
+    "key": "gourmet-glatt",
+    "store_id": "gourmet-glatt",
+    "name": "Gourmet Glatt",
+    "stale_areas": [
+     "lakewood"
+    ],
+    "needs_date": false
+   },
+   {
     "key": "hatzlacha",
     "store_id": "hatzlacha",
     "name": "Hatzlacha Supermarket",
     "stale_areas": [
      "williamsburg"
-    ],
-    "needs_date": false
-   },
-   {
-    "key": "i-and-d",
-    "store_id": "i-and-d",
-    "name": "I & D Glatt Market",
-    "stale_areas": [
-     "fivetowns"
     ],
     "needs_date": false
    },
@@ -157,6 +175,15 @@
     "needs_date": false
    },
    {
+    "key": "npgs",
+    "store_id": "npgs",
+    "name": "NPGS",
+    "stale_areas": [
+     "lakewood"
+    ],
+    "needs_date": false
+   },
+   {
     "key": "pomegranate",
     "store_id": "pomegranate",
     "name": "Pomegranate",
@@ -185,6 +212,15 @@
     "needs_date": false
    },
    {
+    "key": "rockland",
+    "store_id": "rockland",
+    "name": "Rockland Kosher Supermarket",
+    "stale_areas": [
+     "monsey"
+    ],
+    "needs_date": false
+   },
+   {
     "key": "wesley",
     "store_id": "wesley",
     "name": "Wesley Kosher",
@@ -198,24 +234,152 @@
   "all_stores_fresh": false
  },
  "crashed_steps": [],
- "fetch_errors": [],
+ "fetch_errors": [
+  {
+   "project": "grocery-brooklyn",
+   "store": "ocean-fruit",
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+  },
+  {
+   "project": "grocery-brooklyn",
+   "store": "food-expo",
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.shopfoodexpo.com\\', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.shopfoodexpo.co"
+  },
+  {
+   "project": "grocery-brooklyn",
+   "store": "the-corner",
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.cornerheyward.com\\', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.cornerheyward."
+  },
+  {
+   "project": "grocery-brooklyn",
+   "store": "landaus",
+   "error": "HTTPError('500 Server Error: Internal Server Error for url: https://landausmarket.com/proxy-api/AjaxFilter/JsonProductsList')"
+  },
+  {
+   "project": "grocery-brooklyn",
+   "store": "moishas",
+   "error": "RuntimeError('read failed https://shop.moishas.com/v2/retailers/1074/branches')"
+  },
+  {
+   "project": "grocery-brooklyn",
+   "store": "glatt-mart",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-brooklyn",
+   "store": "hatzlacha",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-brooklyn",
+   "store": "kahans",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-brooklyn",
+   "store": "kosher-corner",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-brooklyn",
+   "store": "pomegranate",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-compare",
+   "store": "evergreen",
+   "error": "Error: no Lakewood-area branch found"
+  },
+  {
+   "project": "grocery-compare",
+   "store": "foodex",
+   "error": "Error: no Lakewood-area branch found"
+  },
+  {
+   "project": "grocery-compare",
+   "store": "gourmet-glatt",
+   "error": "Error: no Lakewood-area branch found"
+  },
+  {
+   "project": "grocery-compare",
+   "store": "npgs",
+   "error": "Error: no Lakewood-area branch found"
+  },
+  {
+   "project": "grocery-fivetowns",
+   "store": "gg-cedarhurst",
+   "error": "Error: no matching branch found"
+  },
+  {
+   "project": "grocery-fivetowns",
+   "store": "rockaway-kosher",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-kj",
+   "store": "gesheft-sp",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-kj",
+   "store": "refresh",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-monsey",
+   "store": "rockland",
+   "error": "ValueError('catalog did not reconcile: 33085 unique products vs 36393 reported')"
+  },
+  {
+   "project": "grocery-monsey",
+   "store": "evergreen",
+   "error": "Error: no Monsey branch found"
+  },
+  {
+   "project": "grocery-monsey",
+   "store": "monsey-glatt",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-monsey",
+   "store": "newday",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-monsey",
+   "store": "wesley",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-passaic",
+   "store": "aisle-one",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-queens",
+   "store": "arons",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-teaneck",
+   "store": "cedar",
+   "error": "Error: retailer id not found on the page"
+  },
+  {
+   "project": "grocery-teaneck",
+   "store": "glatt-express",
+   "error": "Error: retailer id not found on the page"
+  }
+ ],
  "areas": [
   {
    "area": "lakewood",
    "name": "Lakewood",
-   "last_updated": "2026-12-27T11:29:19-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.0,
+   "last_updated": "2026-12-31T19:57:59-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.0,
    "stale": false,
    "stores_not_refreshed_this_run": [
-    "Seasons Lakewood",
-    "Seasons Toms River",
-    "Nutmeg Kosher Market",
-    "Aisle 9 Lakewood",
-    "Aisle 9 Jackson",
-    "Super Stop",
-    "Kosher West",
-    "Kosher Village",
     "Evergreen Kosher",
     "Gourmet Glatt",
     "NPGS",
@@ -225,25 +389,12 @@
   {
    "area": "bpflatbush",
    "name": "Boro Park & Flatbush",
-   "last_updated": "2026-12-27T11:16:10-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.2,
+   "last_updated": "2026-12-31T19:42:31-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.3,
    "stale": false,
    "stores_not_refreshed_this_run": [
-    "Breadberry",
-    "Certo Market",
-    "Mega 53 Market",
     "Landau's Kosher Supermarket",
-    "Mountain Fruit",
-    "Einhorn's Supermarket",
-    "Paperific Supermarket",
-    "Fischman's Grocery",
-    "Wiesner's Market",
-    "Rubin's Grocery",
-    "Posner's Food Center",
-    "Appel's Grocery",
-    "Spot Kosher Market Boro Park",
-    "Kol Tuv Supermarket",
     "Moisha's Discount Supermarket",
     "Pomegranate",
     "Glatt Mart",
@@ -253,43 +404,33 @@
   {
    "area": "williamsburg",
    "name": "Williamsburg",
-   "last_updated": "2026-12-27T11:14:50-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.3,
+   "last_updated": "2026-12-31T19:40:07-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.3,
    "stale": false,
    "stores_not_refreshed_this_run": [
-    "Rosemary Kosher Supermarket",
-    "All Fresh Supermarket",
-    "Schwartz Supermarket",
-    "Food Pyramid",
-    "Southside Food Plaza",
-    "Spot Kosher Market Williamsburg",
     "Hatzlacha Supermarket"
    ]
   },
   {
    "area": "crownheights",
    "name": "Crown Heights",
-   "last_updated": "2026-12-27T11:13:22-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.3,
+   "last_updated": "2026-12-31T19:36:34-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.4,
    "stale": false,
    "stores_not_refreshed_this_run": [
-    "The Market Place (KosherFamily)",
-    "Empire Kosher Supermarket",
     "Kahan's Superette"
    ]
   },
   {
    "area": "fivetowns",
    "name": "Five Towns",
-   "last_updated": "2026-12-27T11:10:39-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.3,
+   "last_updated": "2026-12-31T19:49:05-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.2,
    "stale": false,
    "stores_not_refreshed_this_run": [
-    "Seasons Lawrence",
-    "I & D Glatt Market",
     "Gourmet Glatt",
     "Rockaway Kosher"
    ]
@@ -297,15 +438,12 @@
   {
    "area": "monsey",
    "name": "Monsey",
-   "last_updated": "2026-12-27T11:21:56-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.1,
+   "last_updated": "2026-12-31T19:39:03-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.3,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Rockland Kosher Supermarket",
-    "Pineapple Supermarket",
-    "Madanim Supermarket",
-    "NPGS Door2Door (delivery)",
     "Evergreen Kosher Market",
     "Wesley Kosher",
     "Monsey Glatt",
@@ -315,13 +453,11 @@
   {
    "area": "kj",
    "name": "KJ / Monroe",
-   "last_updated": "2026-12-27T11:11:11-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.3,
+   "last_updated": "2026-12-31T19:38:54-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.3,
    "stale": false,
    "stores_not_refreshed_this_run": [
-    "Landau's Supermarket KJ",
-    "Healthway Shop (health food)",
     "Gesheft",
     "Refresh Supermarket"
    ]
@@ -329,13 +465,11 @@
   {
    "area": "teaneck",
    "name": "Teaneck / Bergenfield",
-   "last_updated": "2026-12-27T11:15:01-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.2,
+   "last_updated": "2026-12-31T19:43:06-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.3,
    "stale": false,
    "stores_not_refreshed_this_run": [
-    "Grand & Essex Market",
-    "Food Showcase",
     "Glatt Express",
     "Cedar Market"
    ]
@@ -343,13 +477,11 @@
   {
    "area": "passaic",
    "name": "Passaic / Clifton",
-   "last_updated": "2026-12-27T11:15:01-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.2,
+   "last_updated": "2026-12-31T19:43:06-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.3,
    "stale": false,
    "stores_not_refreshed_this_run": [
-    "Food Showcase",
-    "Grand & Essex Market",
     "Aisle One",
     "Glatt Express",
     "Cedar Market"
@@ -358,25 +490,22 @@
   {
    "area": "queens",
    "name": "Queens (Kew Gardens Hills)",
-   "last_updated": "2026-12-27T11:14:11-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.3,
+   "last_updated": "2026-12-31T19:42:52-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.3,
    "stale": false,
    "stores_not_refreshed_this_run": [
-    "Seasons Queens",
-    "Wasserman Supermarket",
     "Aron's Kissena Farms"
    ]
   },
   {
    "area": "farrockaway",
    "name": "Far Rockaway",
-   "last_updated": "2026-12-27T11:10:39-05:00",
-   "last_updated_date_et": "2026-12-27",
-   "age_hours": 100.3,
+   "last_updated": "2026-12-31T19:36:19-05:00",
+   "last_updated_date_et": "2026-12-31",
+   "age_hours": 0.4,
    "stale": false,
    "stores_not_refreshed_this_run": [
-    "Seasons Lawrence",
     "Rockaway Kosher",
     "Gourmet Glatt"
    ]
