@@ -35,7 +35,8 @@ def _read_pages(session, base, sid, delay, order_by=None):
     items, total, last = {}, None, 1
     page = 1
     while page <= last:
-        params = {'pageNumber': page, 'q': '*', 'filterMode': '00000000'}
+        # 2026-12-31: MyCloudGrocer stopped treating '*' as "everything" (returns 0 products). A single space lists the full catalog.
+        params = {'pageNumber': page, 'q': ' ', 'filterMode': '00000000'}
         if sid is not None:
             params['storeId'] = sid
         if order_by is not None:
