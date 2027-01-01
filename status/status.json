@@ -1,33 +1,14 @@
 {
- "generated": "2027-01-01T02:48:17+00:00",
- "run_started": "2027-01-01T02:46:04+00:00",
+ "generated": "2027-01-01T03:08:30+00:00",
+ "run_started": "2027-01-01T03:06:16+00:00",
  "all_ok": false,
  "stale_areas": [],
- "bot_api_built": "2027-01-01T02:48:17Z",
+ "bot_api_built": "2027-01-01T03:08:30Z",
  "store_freshness": {
   "store_count": 64,
-  "fresh_store_count": 59,
-  "stale_store_count": 5,
+  "fresh_store_count": 62,
+  "stale_store_count": 2,
   "stale_stores": [
-   {
-    "key": "evergreen",
-    "store_id": "evergreen:monsey",
-    "name": "Evergreen Kosher Market",
-    "stale_areas": [
-     "monsey"
-    ],
-    "needs_date": false
-   },
-   {
-    "key": "gg-cedarhurst",
-    "store_id": "gg-cedarhurst",
-    "name": "Gourmet Glatt",
-    "stale_areas": [
-     "fivetowns",
-     "farrockaway"
-    ],
-    "needs_date": false
-   },
    {
     "key": "landaus",
     "store_id": "landaus",
@@ -45,15 +26,6 @@
      "monsey"
     ],
     "needs_date": false
-   },
-   {
-    "key": "wesley",
-    "store_id": "wesley",
-    "name": "Wesley Kosher",
-    "stale_areas": [
-     "monsey"
-    ],
-    "needs_date": false
    }
   ],
   "areas_without_store_data": [],
@@ -67,7 +39,7 @@
    "name": "Lakewood",
    "last_updated": "2027-01-01T02:28:05+00:00",
    "last_updated_date_et": "2026-12-31",
-   "age_hours": 0.3,
+   "age_hours": 0.7,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Seasons Lakewood",
@@ -89,7 +61,7 @@
    "name": "Boro Park & Flatbush",
    "last_updated": "2027-01-01T02:29:37+00:00",
    "last_updated_date_et": "2026-12-31",
-   "age_hours": 0.3,
+   "age_hours": 0.6,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Breadberry",
@@ -117,7 +89,7 @@
    "name": "Williamsburg",
    "last_updated": "2027-01-01T02:30:55+00:00",
    "last_updated_date_et": "2026-12-31",
-   "age_hours": 0.3,
+   "age_hours": 0.6,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Rosemary Kosher Supermarket",
@@ -134,7 +106,7 @@
    "name": "Crown Heights",
    "last_updated": "2027-01-01T02:31:48+00:00",
    "last_updated_date_et": "2026-12-31",
-   "age_hours": 0.3,
+   "age_hours": 0.6,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "The Market Place (KosherFamily)",
@@ -145,7 +117,7 @@
   {
    "area": "fivetowns",
    "name": "Five Towns",
-   "last_updated": "2027-01-01T02:32:32+00:00",
+   "last_updated": "2027-01-01T02:51:16+00:00",
    "last_updated_date_et": "2026-12-31",
    "age_hours": 0.3,
    "stale": false,
@@ -159,9 +131,9 @@
   {
    "area": "monsey",
    "name": "Monsey",
-   "last_updated": "2027-01-01T02:39:42+00:00",
+   "last_updated": "2027-01-01T02:56:11+00:00",
    "last_updated_date_et": "2026-12-31",
-   "age_hours": 0.1,
+   "age_hours": 0.2,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Rockland Kosher Supermarket",
@@ -179,7 +151,7 @@
    "name": "KJ / Monroe",
    "last_updated": "2027-01-01T02:39:29+00:00",
    "last_updated_date_et": "2026-12-31",
-   "age_hours": 0.1,
+   "age_hours": 0.5,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Landau's Supermarket KJ",
@@ -193,7 +165,7 @@
    "name": "Teaneck / Bergenfield",
    "last_updated": "2027-01-01T02:41:09+00:00",
    "last_updated_date_et": "2026-12-31",
-   "age_hours": 0.1,
+   "age_hours": 0.5,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Grand & Essex Market",
@@ -207,7 +179,7 @@
    "name": "Passaic / Clifton",
    "last_updated": "2027-01-01T02:44:47+00:00",
    "last_updated_date_et": "2026-12-31",
-   "age_hours": 0.1,
+   "age_hours": 0.4,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Food Showcase",
@@ -222,7 +194,7 @@
    "name": "Queens (Kew Gardens Hills)",
    "last_updated": "2027-01-01T02:43:05+00:00",
    "last_updated_date_et": "2026-12-31",
-   "age_hours": 0.1,
+   "age_hours": 0.4,
    "stale": false,
    "stores_not_refreshed_this_run": [
     "Seasons Queens",
@@ -233,7 +205,7 @@
   {
    "area": "farrockaway",
    "name": "Far Rockaway",
-   "last_updated": "2027-01-01T02:32:32+00:00",
+   "last_updated": "2027-01-01T02:51:16+00:00",
    "last_updated_date_et": "2026-12-31",
    "age_hours": 0.3,
    "stale": false,
