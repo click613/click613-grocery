@@ -1,0 +1,66 @@
+{
+ "updated": "2027-01-01T12:07:00-0500",
+ "built": "2027-01-01T17:07:09+00:00",
+ "products": 5019,
+ "at_2plus_stores": 5017,
+ "rows": 44721,
+ "stores": [
+  {
+   "key": "food-showcase",
+   "name": "Food Showcase",
+   "town": "Fair Lawn",
+   "items": 6347,
+   "checked": "2027-01-01T12:07:00-0500",
+   "status": null
+  },
+  {
+   "key": "grand-essex",
+   "name": "Grand & Essex Market",
+   "town": "Bergenfield",
+   "items": 9494,
+   "checked": "2027-01-01T12:06:40-0500",
+   "status": null
+  },
+  {
+   "key": "aisle-one",
+   "name": "Aisle One",
+   "town": "Passaic",
+   "items": 15419,
+   "checked": "2027-01-01T02:44:47+0000",
+   "status": null
+  },
+  {
+   "key": "glatt-express",
+   "name": "Glatt Express",
+   "town": "Teaneck",
+   "items": 6358,
+   "checked": "2027-01-01T02:40:07+0000",
+   "status": null
+  },
+  {
+   "key": "cedar",
+   "name": "Cedar Market",
+   "town": "Teaneck",
+   "items": 7103,
+   "checked": "2027-01-01T02:41:09+0000",
+   "status": null
+  }
+ ],
+ "data_url": "data.json.gz",
+ "fields": [
+  "name",
+  "size",
+  "qty",
+  "unit",
+  "dept",
+  "upc",
+  "per",
+  "offers[[store,price_each,was,id,deal_qty,deal_total,odd]]",
+  "match(1=barcode,2=name+size,3=barcode, plus stores without barcodes matched by exact name+size)",
+  "big[[chain,price,url,name,size,note]] (optional, same barcode)"
+ ],
+ "big_chains": [],
+ "big_matched_products": 0,
+ "flyers": [],
+ "note": "Prices come from each store's own website. In-store prices may differ."
+}
