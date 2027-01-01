@@ -1,11 +1,12 @@
 # Click613 Grocery Windows Updater - Interactive One-Time Setup
 $ErrorActionPreference = "Stop"
 
-$AppDir  = Join-Path $env:LOCALAPPDATA "Click613Grocery\app"
-$DataDir = Join-Path $env:LOCALAPPDATA "Click613Grocery"
+$AppDir    = Join-Path $env:LOCALAPPDATA "Click613Grocery\app"
+$DataDir   = Join-Path $env:LOCALAPPDATA "Click613Grocery"
 $TokenFile = Join-Path $DataDir "token.txt"
-$TaskName = "Click613GroceryUpdater"
-$SrcDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+$CaBundle  = Join-Path $DataDir "windows-roots.pem"
+$TaskName  = "Click613GroceryUpdater"
+$SrcDir    = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 Write-Host ""
 Write-Host "=====================================================" -ForegroundColor Cyan
@@ -33,7 +34,7 @@ if (-not $NodeExe) {
     }
     if (-not $NodeExe) {
         Write-Host ""
-        Write-Host "Please install Node.js LTS from https://nodejs.org/ and then double-click Install.bat again." -ForegroundColor Red
+        Write-Host "Please install Node.js LTS from https://nodejs.org/ and then run setup again." -ForegroundColor Red
         Start-Process "https://nodejs.org/"
         exit 1
     }
@@ -42,10 +43,33 @@ $NodeDir = Split-Path -Parent $NodeExe
 $env:Path = "$NodeDir;$env:Path"
 Write-Host "[1/5] Node.js ready: $(& $NodeExe -v)" -ForegroundColor Green
 
-# 2. Copy updater files to %LOCALAPPDATA%\Click613Grocery\app and install playwright-core
-Write-Host "[2/5] Installing updater files into $AppDir ..." -ForegroundColor Cyan
+# Export Windows trusted root CAs so Node/npm trust kosher filters & Windows root certificates cleanly
 New-Item -ItemType Directory -Force -Path $AppDir | Out-Null
 New-Item -ItemType Directory -Force -Path $DataDir | Out-Null
+try {
+    $pemBuilder = New-Object System.Text.StringBuilder
+    $seen = New-Object System.Collections.Generic.HashSet[string]
+    foreach ($storePath in @("Cert:\LocalMachine\Root", "Cert:\CurrentUser\Root")) {
+        if (Test-Path $storePath) {
+            foreach ($cert in Get-ChildItem $storePath) {
+                if ($seen.Add($cert.Thumbprint)) {
+                    $b64 = [Convert]::ToBase64String($cert.RawData, [Base64FormattingOptions]::InsertLineBreaks)
+                    [void]$pemBuilder.AppendLine("-----BEGIN CERTIFICATE-----")
+                    [void]$pemBuilder.AppendLine($b64)
+                    [void]$pemBuilder.AppendLine("-----END CERTIFICATE-----")
+                }
+            }
+        }
+    }
+    [System.IO.File]::WriteAllText($CaBundle, $pemBuilder.ToString(), [System.Text.Encoding]::ASCII)
+    $env:NODE_EXTRA_CA_CERTS = $CaBundle
+    Write-Host "      Synced Windows root certificates for Node/npm ($($seen.Count) CAs)." -ForegroundColor DarkGray
+} catch {
+    Write-Host "      Note: could not export Windows root CAs ($($_.Exception.Message)); continuing..." -ForegroundColor Yellow
+}
+
+# 2. Copy updater files to %LOCALAPPDATA%\Click613Grocery\app and install playwright-core
+Write-Host "[2/5] Installing updater files into $AppDir ..." -ForegroundColor Cyan
 foreach ($f in @("package.json", "sync.mjs", "run-hidden.vbs", "Run-Now.bat", "Uninstall.bat", "README.md")) {
     $src = Join-Path $SrcDir $f
     if (Test-Path $src) { Copy-Item -Force $src (Join-Path $AppDir $f) }
