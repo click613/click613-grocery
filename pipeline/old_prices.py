@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Runs before every refresh (see .github/workflows/daily-refresh.yml). Safe to run again: a file already changed is left alone.
 
-1. A store not read for 14+ days keeps its prices on the page, dated and greyed, below the current ones. It is never "Lowest",
-   never the winning list total, its sales are left out of Best sales, and the bot lists it after the current prices.
+1. A store not read for 14+ days keeps its prices on the page, dated and greyed, below the current ones. It is never "Lowest"
+   or "Sale", never the winning list total, its sales are left out of Best sales, and the bot lists it after the current prices.
 2. Brooklyn's Best sales were frozen since Oct 22 2026: its build.py loaded Lakewood's deals.py. Each area now loads its own."""
 import glob,re
 fs=[f for f in sorted(glob.glob('projects/*/site/app.js')+glob.glob('projects/grocery-brooklyn/areas/*/site/app.js'))]
@@ -18,6 +18,10 @@ function oldD(i){return oldS(i)?"price from "+fmtNY(pdate(STORES[i].checked),{mo
 ('(o[6]?" oddrow":"")','(o[6]?" oddrow":"")+(oldS(o[0])?" oldrow":"")'),
 ("if(!ok(offs[i])||offs[i][1]>bl.pr)","if(!ok(offs[i])||oldS(offs[i][0])||offs[i][1]>bl.pr)"),
 ("return (a.miss-b.miss)||(a.total-b.total)","return (oldS(a.s)-oldS(b.s))||(a.miss-b.miss)||(a.total-b.total)"),
+("(o[2]>0&&!o[4]?'<span class=\"tag sale\">","(o[2]>0&&!o[4]&&!oldS(o[0])?'<span class=\"tag sale\">"),
+("(o[4]>1?'<span class=\"tag deal\">","(o[4]>1&&!oldS(o[0])?'<span class=\"tag deal\">"),
+("if(o[2]>0) pr='<s>'","if(o[2]>0&&!oldS(o[0])) pr='<s>'"),
+("return ok(o)&&(o[2]>0)&&(si2<0","return ok(o)&&!oldS(o[0])&&(o[2]>0)&&(si2<0"),
 ("bestFull=rows.filter(function(r){return !r.miss})","bestFull=rows.filter(function(r){return !r.miss&&!oldS(r.s)})"),
 ("!r.miss&&r.total===bf","!r.miss&&!oldS(r.s)&&r.total===bf"),
 ("""' items</span>':'')+'</td><td class="r">'+money(r.total)""","""' items</span>':'')+(oldS(r.s)?'<span class="miss">'+esc(oldD(r.s))+'</span>':'')+'</td><td class="r">'+money(r.total)"""),
@@ -58,6 +62,8 @@ def ed(f, R):
         if s.count(a)!=1: sys.exit(f"old_prices: {f} changed, text not found once: {a[:60]}")
         s=s.replace(a,b)
     open(f,'w',encoding='utf-8').write(s)
+MS=("return ok(o)&&o[2]>0&&s.idx[o[0]]","return ok(o)&&!oldS(o[0])&&o[2]>0&&s.idx[o[0]]")
+for f in ['projects/instacart-cities/multistore.js']+[x for x in fs if '/*MS_V1 ' in open(x,encoding='utf-8').read()]: ed(f,[MS])
 for f in sorted(glob.glob('projects/*/deals.py')):
     ed(f,[("si, each, was, oid, dq, dtot, odd = o\n","si, each, was, oid, dq, dtot, odd = o[:7]   # an 8th field (the brand) may follow\n")])
 for f in sorted(glob.glob('projects/*/build.py')):
