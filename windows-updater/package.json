@@ -1,0 +1,14 @@
+{
+  "name": "click613-grocery-windows-updater",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Windows updater for the 22 Self Point kosher grocery stores in click613/click613-grocery.",
+  "scripts": {
+    "sync": "node sync.mjs",
+    "sync-now": "node sync.mjs --force --dispatch-rebuild"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}
